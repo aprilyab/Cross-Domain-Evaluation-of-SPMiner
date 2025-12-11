@@ -1,0 +1,13 @@
+__pycache__/
+env/
+log/
+log-*/
+*.p
+plots/
+data/
+runs/
+*.sw?
+orca/
+core
+deepsnap-experimental/
+ckpt/
