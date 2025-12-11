@@ -1,10 +1,6 @@
-# PyTorch (CPU or GPU build depending on your environment)
-torch==2.9.1+cpu
-torchvision==0.24.1+cpu
-torchaudio==2.9.1+cpu
-
 # Graph and network analysis
 networkx==3.4.2
+
 numpy==1.26.0
 scipy==1.11.1
 
@@ -26,3 +22,4 @@ filelock==3.20.0
 # Optional: Jupyter support if using notebooks
 jupyterlab==4.3.2
 ipython==8.16.0
+tqdm==4.67.1
